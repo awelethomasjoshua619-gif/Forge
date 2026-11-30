@@ -1,0 +1,72 @@
+name: forge
+description: "FORGE — The Brotherhood Network"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Supabase
+  supabase_flutter: ^2.8.4
+
+  # State management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Navigation
+  go_router: ^14.6.2
+
+  # UI
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  timeago: ^3.7.0
+  flutter_svg: ^2.0.17
+
+  # Local storage
+  shared_preferences: ^2.3.3
+  flutter_secure_storage: ^9.2.4
+
+  # Utils
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  url_launcher: ^6.3.1
+  image_picker: ^1.1.2
+  path: ^1.9.1
+
+  # Connectivity
+  connectivity_plus: ^6.1.1
+
+  # Media
+  flutter_image_compress: ^2.3.0
+  record: 5.2.1
+  just_audio: ^0.9.43
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # In-app local notifications (foreground alert display, no Firebase required)
+  flutter_local_notifications: ^18.0.1
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^8.2.1
+  share_plus: ^12.0.2
+  local_auth: ^3.0.2
+  video_player: ^2.14.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.13
+  riverpod_generator: ^2.6.2
+  json_serializable: ^6.9.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/

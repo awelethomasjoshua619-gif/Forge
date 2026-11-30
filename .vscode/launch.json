@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "FORGE (Debug)",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "debug",
+      "toolArgs": [
+        "--dart-define=SUPABASE_URL=https://kkqpyrqrpijdtxapbupo.supabase.co",
+        "--dart-define=SUPABASE_PUBLISHABLE_KEY=sb_publishable_Q37Wat05ndrxH911Q5L1xg_aydpXm0R"
+      ]
+    },
+    {
+      "name": "FORGE (Release)",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release",
+      "toolArgs": [
+        "--dart-define=SUPABASE_URL=https://kkqpyrqrpijdtxapbupo.supabase.co",
+        "--dart-define=SUPABASE_PUBLISHABLE_KEY=sb_publishable_Q37Wat05ndrxH911Q5L1xg_aydpXm0R"
+      ]
+    }
+  ]
+}
